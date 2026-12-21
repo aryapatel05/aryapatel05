@@ -1,6 +1,6 @@
 # Arya Sutariya — Creator of Ultimate Desk
 
-Official website: **[https://ultimate-desk.pages.dev](https://ultimate-desk.pages.dev)**
+Official website: https://ultimate-desk.pages.dev/about
 
 ## About Ultimate Desk
 
